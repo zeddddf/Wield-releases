@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "wield.filemanager",
+  "latest": {
+    "version": "0.1.0",
+    "build": 651,
+    "url": "https://github.com/zeddddf/Wield-releases/releases/download/v0.1.651/Wield-0.1.651-x64.msi",
+    "sha256": "e65421ac433bea593070e1f30409e0efde70fc6dc5d8225823b845ab8c0943de",
+    "size": 15814656,
+    "mandatory": false,
+    "notes_url": "https://github.com/zeddddf/Wield-releases/releases/tag/v0.1.651"
+  }
+}
